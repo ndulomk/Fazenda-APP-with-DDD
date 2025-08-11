@@ -1,0 +1,40 @@
+{
+  "name": "fazenda",
+  "version": "1.0.0",
+  "description": "DDD backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "cross-env DEBUG=app* nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "debug": "^4.4.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "kafkajs": "^2.2.4",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.1",
+    "pdfkit": "^0.17.1",
+    "prom-client": "^15.1.3",
+    "sqlite3": "^5.1.7",
+    "systeminformation": "^5.27.6",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "ws": "^8.18.2"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}
